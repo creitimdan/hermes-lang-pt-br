@@ -1,6 +1,6 @@
 {
  "_comment": "Placeholder shape of the English desktop bundle, emitted by tools/emit-en.mjs at the revision in `ref`. Used by tools/verify_pack.py to check the desktop surface; regenerate it on every desktop resync.",
- "ref": "f4affc580d2df8a28cb18286d6f5abf7e00dcec9",
+ "ref": "d02acbd7034a7ee0ef091ba471968e53535ae990",
  "placeholders": {
   "agents.activeCount": [
    "0"
@@ -82,7 +82,17 @@
   "assistant.approval.alwaysDescription": [
    "0"
   ],
+  "assistant.approval.boundary.filesMore": [
+   "0"
+  ],
+  "assistant.approval.device.askTitle": [
+   "0",
+   "1"
+  ],
   "assistant.approval.network.timedOut": [
+   "0"
+  ],
+  "assistant.approval.runsOn.other": [
    "0"
   ],
   "assistant.catalogInstall.envVar": [
@@ -266,9 +276,18 @@
   "assistant.thread.errorOpenProviderSettings": [
    "0"
   ],
+  "assistant.thread.errorRateLimitQuotaResetBody": [
+   "0"
+  ],
+  "assistant.thread.errorRateLimitQuotaTitle": [
+   "0"
+  ],
   "assistant.thread.errorRateLimitResetBody": [
    "0",
    "1"
+  ],
+  "assistant.thread.errorResolvedNote": [
+   "0"
   ],
   "assistant.thread.errorRetryAtResetShort": [
    "0"
@@ -288,6 +307,9 @@
    "0"
   ],
   "assistant.thread.loadingLocalModel": [
+   "0"
+  ],
+  "assistant.thread.replyingTo": [
    "0"
   ],
   "assistant.thread.resumeWhenBackgroundDone": [
@@ -359,6 +381,9 @@
    "0"
   ],
   "billingBlock.titleProvider": [
+   "0"
+  ],
+  "boot.crashNotice.rendererMessage": [
    "0"
   ],
   "boot.desktopBootFailedWithMessage": [
@@ -545,6 +570,9 @@
   "composer.voiceAccessNextApiKey": [
    "0"
   ],
+  "composer.voiceAccessNextChain": [
+   "0"
+  ],
   "composer.voiceAccessNextSubscription": [
    "0"
   ],
@@ -557,6 +585,16 @@
   ],
   "composer.voiceAccessSignedIn": [
    "0"
+  ],
+  "composer.voiceAccessStepApiKey": [
+   "0"
+  ],
+  "composer.voiceAccessStepPlan": [
+   "0"
+  ],
+  "composer.voiceAccessThen": [
+   "0",
+   "1"
   ],
   "composer.voiceAccessUse": [
    "0"
@@ -778,6 +816,9 @@
    "0"
   ],
   "desktop.hydrationSyncing": [
+   "0"
+  ],
+  "desktop.machineUnreachable": [
    "0"
   ],
   "desktop.modelSwitchConfirmTitle": [
@@ -1074,6 +1115,10 @@
    "0",
    "2"
   ],
+  "notifications.voice.authFallbackToNous": [
+   "2",
+   "0"
+  ],
   "notifications.voice.autoFallback": [
    "0",
    "1",
@@ -1104,6 +1149,21 @@
    "2"
   ],
   "notifications.voice.useApiKey": [
+   "0"
+  ],
+  "onboarding.cliSignIn.accountAdded": [
+   "0"
+  ],
+  "onboarding.cliSignIn.addAccount": [
+   "0"
+  ],
+  "onboarding.cliSignIn.remove": [
+   "0"
+  ],
+  "onboarding.cliSignIn.signedInAgain": [
+   "0"
+  ],
+  "onboarding.cliSignIn.stateRateLimited": [
    "0"
   ],
   "onboarding.connectedPicking": [
@@ -1160,6 +1220,19 @@
    "0"
   ],
   "preview.noInlineBody": [
+   "0"
+  ],
+  "preview.reportExport.doneMessage": [
+   "0",
+   "1"
+  ],
+  "preview.reportExport.exportAction": [
+   "0"
+  ],
+  "preview.reportExport.skipped": [
+   "0"
+  ],
+  "preview.reportExport.unverified": [
    "0"
   ],
   "preview.saveFailed": [
@@ -1489,10 +1562,21 @@
    "0",
    "1"
   ],
+  "redesign.connections.disconnect.accounts": [
+   "0"
+  ],
   "redesign.connections.disconnect.body": [
    "0"
   ],
+  "redesign.connections.disconnect.keeps": [
+   "0",
+   "0",
+   "0"
+  ],
   "redesign.connections.disconnect.title": [
+   "0"
+  ],
+  "redesign.connections.disconnect.unavailable": [
    "0"
   ],
   "redesign.connections.errors.connectTitle": [
@@ -1540,6 +1624,10 @@
   ],
   "redesign.connections.sheet.finishSignInBody": [
    "0"
+  ],
+  "redesign.connections.sheet.numberedAccount": [
+   "0",
+   "1"
   ],
   "redesign.connections.sheet.permissionsTooltip": [
    "0"
@@ -1633,6 +1721,12 @@
    "0",
    "1"
   ],
+  "redesign.discovery.tray.dismissNamed": [
+   "0"
+  ],
+  "redesign.discovery.tray.notifications": [
+   "0"
+  ],
   "redesign.library.imageSource": [
    "0",
    "1",
@@ -1656,6 +1750,29 @@
   "redesign.library.summary": [
    "0",
    "1"
+  ],
+  "redesign.machineVersions.confirmTitle": [
+   "0"
+  ],
+  "redesign.machineVersions.machineAvailable": [
+   "0"
+  ],
+  "redesign.machineVersions.machineAvailableBody": [
+   "0",
+   "1"
+  ],
+  "redesign.machineVersions.machinesAvailable": [
+   "0"
+  ],
+  "redesign.machineVersions.updateAllConfirm": [
+   "0"
+  ],
+  "redesign.machineVersions.updateAvailableMove": [
+   "0",
+   "1"
+  ],
+  "redesign.machineVersions.version": [
+   "0"
   ],
   "redesign.overviewActions.disconnectedTitle": [
    "name"
@@ -1800,6 +1917,26 @@
   "redesign.settingsPages.gateway.agents": [
    "0"
   ],
+  "redesign.voiceKinds.callLive": [
+   "0"
+  ],
+  "redesign.voiceKinds.callNotReady": [
+   "0"
+  ],
+  "redesign.voiceKinds.menuLive": [
+   "0"
+  ],
+  "redesign.voiceKinds.needsKey": [
+   "0"
+  ],
+  "redesign.voiceKinds.needsNousOrSignInOrKey": [
+   "0",
+   "1"
+  ],
+  "redesign.voiceKinds.needsSignInOrKey": [
+   "0",
+   "1"
+  ],
   "remoteDisplayBanner.message": [
    "0"
   ],
@@ -1906,9 +2043,6 @@
   "settings.appearance.uiScaleDesc": [
    "0"
   ],
-  "settings.backup.acknowledge": [
-   "0"
-  ],
   "settings.backup.backupKept": [
    "0"
   ],
@@ -1919,29 +2053,37 @@
    "0",
    "1"
   ],
-  "settings.backup.confirmTitle": [
-   "0"
+  "settings.backup.collision": [
+   "0",
+   "1"
   ],
-  "settings.backup.doneHelp": [
-   "0"
+  "settings.backup.copyAgents": [
+   "0",
+   "1"
   ],
-  "settings.backup.gatewayDown": [
-   "0"
+  "settings.backup.doneAgents": [
+   "0",
+   "1"
+  ],
+  "settings.backup.notAdded": [
+   "0",
+   "1"
   ],
   "settings.backup.partialHelp": [
    "0"
   ],
-  "settings.backup.replace": [
+  "settings.backup.renameLabel": [
    "0"
   ],
   "settings.backup.routinesPaused": [
    "0",
    "1"
   ],
-  "settings.backup.stepRestore": [
+  "settings.backup.signInsAgain": [
+   "1",
    "0"
   ],
-  "settings.backup.undoNote": [
+  "settings.backup.stepRestore": [
    "0"
   ],
   "settings.backup.undoneHelp": [
@@ -2082,6 +2224,9 @@
   "settings.gateway.sshReachable": [
    "0",
    "1"
+  ],
+  "settings.gateway.sshRetryPaused": [
+   "0"
   ],
   "settings.gateway.userDevice.status": [
    "0",
@@ -2584,6 +2729,13 @@
    "1",
    "2"
   ],
+  "shell.modelMenu.signInExpired": [
+   "0"
+  ],
+  "shell.modelMenu.usageLastKnown": [
+   "0",
+   "1"
+  ],
   "shell.modelMenu.usageLeft": [
    "0",
    "1"
@@ -2642,6 +2794,21 @@
   "shell.statusbar.connectionSshTooltip": [
    "0"
   ],
+  "shell.statusbar.contextUsagePanel.allowance.failed": [
+   "0"
+  ],
+  "shell.statusbar.contextUsagePanel.allowance.lastRead": [
+   "0"
+  ],
+  "shell.statusbar.contextUsagePanel.allowance.resetsIn": [
+   "0"
+  ],
+  "shell.statusbar.contextUsagePanel.allowance.throttled": [
+   "0"
+  ],
+  "shell.statusbar.contextUsagePanel.allowance.used": [
+   "0"
+  ],
   "shell.statusbar.contextUsagePanel.compact.questionNamed": [
    "0"
   ],
@@ -2697,13 +2864,29 @@
   "sidebar.noMatch": [
    "0"
   ],
+  "sidebar.projects.deleteSharedTitle": [
+   "0"
+  ],
   "sidebar.projects.enter": [
+   "0"
+  ],
+  "sidebar.projects.lowDiskBody": [
+   "1",
    "0"
   ],
   "sidebar.projects.movedTo": [
    "0"
   ],
+  "sidebar.projects.removeFromAgent": [
+   "0"
+  ],
   "sidebar.projects.reorder": [
+   "0"
+  ],
+  "sidebar.projects.shareAgentsTitle": [
+   "0"
+  ],
+  "sidebar.projects.sharedWith": [
    "0"
   ],
   "sidebar.projects.showAllCount": [
@@ -3076,6 +3259,9 @@
   "statusStack.control.actionFailed": [
    "0"
   ],
+  "statusStack.control.continueGoal": [
+   "0"
+  ],
   "statusStack.control.controlUnavailable": [
    "0"
   ],
@@ -3100,6 +3286,12 @@
    "1"
   ],
   "statusStack.control.goalDoneTurns": [
+   "0"
+  ],
+  "statusStack.control.goalIdleDays": [
+   "0"
+  ],
+  "statusStack.control.goalIdleHours": [
    "0"
   ],
   "statusStack.control.goalTurn": [

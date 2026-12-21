@@ -6,6 +6,12 @@ cannot carry array- or object-valued entries, so the Desktop ceiling is 5,517 of
 
 ## Unreleased
 
+- **Resync against `main` @ `d02acbd7034a`**: upstream (2026-12-13→21) added the approval-boundary and rule-explanation copy (`assistant.approval.boundary.*`, `assistant.approval.device.*`, core `approval.why.*`), the report-export preview, onboarding multi-account sign-in, the redesigned-shell follow-ups (`redesign.machineVersions`, `redesign.discovery`, `redesign.voiceKinds`, `redesign.connections`, `redesign.routines`), sidebar project sharing, shell model-menu session expiry, status-stack goal controls, boot crash notice, gateway connection notifications and the TUI RPC connection states.
+- **Core (100.0% — 3,613/3,613)**: 31 new keys translated, 4 stale keys dropped.
+- **TUI (100.0% — 1,471/1,471)**: 7 new keys translated, 1 stale key dropped.
+- **Desktop (99.9% — 7,757/7,764)**: 316 new keys translated, 31 stale keys dropped; the 7 remaining reference keys are 6 array/structured values and the empty English string `redesign.portalBranch.branchedFrom.after`, which a text pack cannot carry.
+- Desktop placeholder reference regenerated at `d02acbd7034a` (1,100 keys with placeholders out of 7,758); `tools/verify_pack.py --ref d02acbd7034a`: **PASS** — 0 errors, 0 unknown keys, 0 placeholder divergences.
+
 - **Resync against `main` @ `f4affc580d`**: upstream opened the redesigned shell copy (`redesign.<area>.*`) to language packs ([#168631](https://github.com/NousResearch/hermes-agent/pull/168631)), so Connections, Routines, Library, the agent pages, first-run, Hermes Cloud machines and the new Settings can now be translated by this pack.
 - **Core (100.0% — 3,586/3,586)**: 44 new keys translated, 3 value-only rewrites, 0 stale.
 - **TUI (100.0% — 1,465/1,465)**: 14 new keys translated, 0 stale.
